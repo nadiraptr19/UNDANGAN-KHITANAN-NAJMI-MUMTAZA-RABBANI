@@ -1,0 +1,1092 @@
+<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
+
+<title>Undangan Najmi Maroon Emas</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,700;1,500&family=Great+Vibes&family=Playfair+Display:wght@500;700&family=Poppins:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+:root{
+  --b50:#f8f1e7; --b100:#f0e2d0; --b200:#e2c9b0; --b400:#b5525f; --b600:#8c2a38; --b800:#5a0f1a;
+  --gold:#b8913f; --gold2:#e6c97a; --ink:#3a1a1e;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:'Poppins',sans-serif;color:var(--ink);background:var(--b50);line-height:1.7;font-weight:300}
+body.locked{overflow:hidden}
+h1,h2,h3,.serif{font-family:'Cormorant Garamond',serif;font-weight:700}
+.wrap{max-width:480px;margin:0 auto;background:#fff;box-shadow:0 0 60px rgba(90,15,26,.15);position:relative;overflow:hidden}
+p{font-size:.92rem}
+
+/* ---------- motif sulapa eppa ---------- */
+.motif{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='48' height='48' viewBox='0 0 48 48'%3E%3Cpath d='M24 4 44 24 24 44 4 24Z' fill='none' stroke='%23b8913f' stroke-opacity='.35'/%3E%3Cpath d='M24 14 34 24 24 34 14 24Z' fill='none' stroke='%23b8913f' stroke-opacity='.35'/%3E%3Ccircle cx='24' cy='24' r='2' fill='%23b8913f' fill-opacity='.4'/%3E%3C/svg%3E");animation:drift 40s linear infinite}
+@keyframes drift{to{background-position:96px 96px}}
+.band{height:28px;background-repeat:repeat-x;background-size:auto 28px;animation:slide 6s linear infinite;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='28' height='28' viewBox='0 0 28 28'%3E%3Cpath d='M14 2 26 14 14 26 2 14Z' fill='%23b8913f' fill-opacity='.9'/%3E%3Cpath d='M14 8 20 14 14 20 8 14Z' fill='%23eef5fb'/%3E%3C/svg%3E")}
+@keyframes slide{to{background-position:28px 0}}
+
+/* ---------- partikel jatuh ---------- */
+#fx{position:fixed;inset:0;pointer-events:none;z-index:40;overflow:hidden}
+#fx i{position:absolute;top:-30px;width:var(--s);height:var(--s);background:var(--c);transform:rotate(45deg);opacity:.75;animation:fall var(--t) linear var(--d) infinite}
+@keyframes fall{0%{transform:translate(0,-30px) rotate(45deg)}50%{transform:translate(var(--x),55vh) rotate(225deg)}100%{transform:translate(0,110vh) rotate(405deg)}}
+
+section{padding:76px 28px;text-align:center;position:relative}
+.eyebrow{font-size:.7rem;letter-spacing:.35em;text-transform:uppercase;color:var(--gold);font-weight:500}
+h2{font-size:2.2rem;color:var(--b800);margin:6px 0 18px;line-height:1.15}
+.divider{width:64px;height:2px;background:linear-gradient(90deg,transparent,var(--gold),transparent);margin:16px auto;position:relative}
+.divider::after{content:"";position:absolute;left:50%;top:50%;width:9px;height:9px;background:var(--gold);transform:translate(-50%,-50%) rotate(45deg);animation:pulse 2.4s ease-in-out infinite}
+@keyframes pulse{50%{transform:translate(-50%,-50%) rotate(45deg) scale(1.5);opacity:.6}}
+
+.btn{display:inline-block;border:0;cursor:pointer;font:500 .82rem 'Poppins',sans-serif;letter-spacing:.08em;padding:13px 28px;border-radius:999px;background:var(--b800);color:#fff;text-decoration:none;transition:.25s}
+.btn:hover{background:var(--b600);transform:translateY(-2px)}
+.btn.gold{background:var(--gold)} .btn.gold:hover{background:#9c7a31}
+.btn.ghost{background:transparent;color:var(--b800);border:1px solid var(--b800)}
+.btn.ghost:hover{background:var(--b800);color:#fff}
+.btn.glow{animation:glow 2s ease-in-out infinite}
+@keyframes glow{0%,100%{box-shadow:0 0 0 0 rgba(184,145,63,.55)}50%{box-shadow:0 0 0 14px rgba(184,145,63,0)}}
+
+/* ---------- cover ---------- */
+#cover{position:fixed;inset:0;z-index:100;display:flex;align-items:center;justify-content:center;text-align:center;padding:24px;overflow:hidden;
+  background:linear-gradient(180deg,var(--b100),var(--b200) 55%,var(--b400));color:var(--b800);transition:opacity .6s .9s,visibility 0s 1.5s}
+#cover .motif{position:absolute;inset:0;opacity:.8}
+#cover.open{opacity:0;visibility:hidden}
+.door{position:absolute;top:0;bottom:0;width:50%;background:linear-gradient(180deg,var(--b800),#7a1a28);z-index:3;transition:transform 1s cubic-bezier(.7,0,.2,1)}
+.door.l{left:0;border-right:2px solid var(--gold)} .door.r{right:0;border-left:2px solid var(--gold)}
+.door::after{content:"";position:absolute;inset:0;opacity:.35;background-image:inherit}
+#cover.open .door.l{transform:translateX(-101%)} #cover.open .door.r{transform:translateX(101%)}
+.cover-in{position:relative;z-index:4;max-width:360px;width:100%;transition:opacity .4s,transform .6s}
+#cover.open .cover-in{opacity:0;transform:scale(.9)}
+.cover-frame{border:1px solid var(--gold);padding:40px 26px;background:rgba(255,255,255,.6);backdrop-filter:blur(5px);outline:1px solid rgba(184,145,63,.4);outline-offset:7px;animation:rise 1.2s ease both}
+@keyframes rise{from{opacity:0;transform:translateY(30px)}}
+.crescent{width:64px;height:64px;margin:0 auto 6px;animation:sway 4s ease-in-out infinite;transform-origin:50% 0}
+@keyframes sway{50%{transform:rotate(8deg)}0%,100%{transform:rotate(-8deg)}}
+#cover h1{font-size:3rem;line-height:1.05;margin:8px 0}
+.shine{background:linear-gradient(100deg,var(--b800) 30%,var(--gold) 50%,var(--b800) 70%);background-size:250% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:shine 4s linear infinite}
+@keyframes shine{to{background-position:-250% 0}}
+.guest{margin:22px 0 20px;font-size:.8rem}
+.guest b{display:block;font-size:1.15rem;font-weight:500;color:var(--b800)}
+
+/* ---------- hero ---------- */
+#hero{padding:60px 24px 70px;background:linear-gradient(180deg,var(--b200),var(--b100) 45%,#fff);overflow:hidden}
+#hero .motif{position:absolute;inset:0;opacity:.5}
+#hero>*{position:relative}
+.cloud{position:absolute!important;width:160px;height:46px;border-radius:50px;background:rgba(255,255,255,.75);filter:blur(2px);animation:cloud 26s linear infinite}
+.cloud::before,.cloud::after{content:"";position:absolute;background:inherit;border-radius:50%}
+.cloud::before{width:70px;height:70px;left:22px;top:-32px} .cloud::after{width:50px;height:50px;left:80px;top:-20px}
+.cloud.c1{top:70px;left:-200px} .cloud.c2{top:230px;left:-200px;animation-duration:38s;animation-delay:-14s;transform:scale(.7)}
+@keyframes cloud{to{transform:translateX(760px)}}
+.star{position:absolute!important;width:10px;height:10px;background:var(--gold2);clip-path:polygon(50% 0,62% 38%,100% 50%,62% 62%,50% 100%,38% 62%,0 50%,38% 38%);animation:twinkle 2.4s ease-in-out infinite}
+@keyframes twinkle{0%,100%{opacity:.2;transform:scale(.6)}50%{opacity:1;transform:scale(1.4)}}
+.bismillah{font-size:1.7rem;color:var(--b800);font-family:'Cormorant Garamond',serif}
+.photo-wrap{position:relative;width:250px;height:330px;margin:26px auto 18px}
+.ring{position:absolute;inset:-18px;border:2px dashed var(--gold);border-radius:999px 999px 40px 40px;animation:spin-s 18s linear infinite;opacity:.8}
+.ring.r2{inset:-30px;border-color:var(--b400);animation-direction:reverse;animation-duration:26s}
+@keyframes spin-s{50%{transform:scale(1.03)}}
+.photo{position:absolute;inset:0;border-radius:999px 999px 28px 28px;overflow:hidden;border:5px solid #fff;outline:2px solid var(--gold);box-shadow:0 20px 40px rgba(90,15,26,.3);animation:float 5s ease-in-out infinite}
+.photo img{width:100%;height:100%;object-fit:cover;object-position:50% 38%;animation:zoom 14s ease-in-out infinite alternate}
+@keyframes float{50%{transform:translateY(-10px)}}
+@keyframes zoom{to{transform:scale(1.08)}}
+.badge{position:absolute;bottom:-14px;left:50%;transform:translateX(-50%);background:var(--b800);color:#fff;font-size:.68rem;letter-spacing:.2em;text-transform:uppercase;padding:6px 18px;border-radius:999px;border:1px solid var(--gold);white-space:nowrap;z-index:2}
+#hero h1{font-size:2.7rem;line-height:1.05;margin:26px 0 4px}
+.cd{display:flex;gap:10px;justify-content:center;margin-top:26px}
+.cd div{width:70px;padding:12px 0;background:#fff;border:1px solid var(--b200);border-top:3px solid var(--gold);border-radius:8px;box-shadow:0 6px 14px rgba(90,15,26,.08)}
+.cd b{display:block;font:700 1.7rem 'Cormorant Garamond',serif;color:var(--b800);line-height:1}
+.cd b.bump{animation:bump .4s}
+@keyframes bump{40%{transform:translateY(-6px) scale(1.15);color:var(--gold)}}
+.cd span{font-size:.62rem;letter-spacing:.15em;text-transform:uppercase;color:var(--b600)}
+.scroll{margin-top:30px;font-size:.7rem;letter-spacing:.2em;color:var(--b600)}
+.scroll::after{content:"";display:block;width:2px;height:34px;margin:8px auto 0;background:linear-gradient(var(--gold),transparent);animation:down 1.6s ease-in-out infinite}
+@keyframes down{0%{transform:scaleY(0);transform-origin:top}50%{transform:scaleY(1);transform-origin:top}51%{transform-origin:bottom}100%{transform:scaleY(0);transform-origin:bottom}}
+
+/* ---------- konten ---------- */
+.alt{background:var(--b50)}
+.ayat{font-style:italic;font-family:'Cormorant Garamond',serif;font-size:1.18rem;color:var(--b800)}
+.ortu{font:700 1.5rem 'Cormorant Garamond',serif;color:var(--b800);margin-top:6px}
+.facts{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin-top:22px}
+.fact{background:#fff;border:1px solid var(--b200);border-radius:12px;padding:12px 18px;min-width:130px}
+.fact small{display:block;font-size:.65rem;letter-spacing:.2em;text-transform:uppercase;color:var(--gold)}
+.fact b{font-weight:500;color:var(--b800);font-size:.9rem}
+
+.card{background:#fff;border-radius:16px;padding:30px 22px;margin-top:20px;position:relative;box-shadow:0 14px 34px rgba(90,15,26,.12);isolation:isolate}
+.card::before{content:"";position:absolute;inset:-2px;border-radius:18px;z-index:-1;background:conic-gradient(from var(--a,0deg),var(--gold),var(--b200),var(--gold2),var(--b400),var(--gold));animation:turn 6s linear infinite}
+.card::after{content:"";position:absolute;inset:0;border-radius:16px;background:#fff;z-index:-1}
+@property --a{syntax:'<angle>';inherits:false;initial-value:0deg}
+@keyframes turn{to{--a:360deg}}
+.card h3{font-size:1.8rem;color:var(--b800)}
+.row{display:flex;gap:14px;align-items:flex-start;text-align:left;margin-top:16px}
+.ico{flex:none;width:42px;height:42px;border-radius:50%;background:var(--b100);display:grid;place-items:center;color:var(--b800);animation:pop 3s ease-in-out infinite}
+.row:nth-of-type(2) .ico{animation-delay:.4s}.row:nth-of-type(3) .ico{animation-delay:.8s}
+@keyframes pop{50%{transform:scale(1.12);background:var(--b200)}}
+.row b{font-weight:500;color:var(--b800);display:block;line-height:1.3}
+.row span{font-size:.85rem}
+.acts{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-top:22px}
+
+form{text-align:left;margin-top:20px}
+label{display:block;font-size:.78rem;font-weight:500;margin:14px 0 5px;color:var(--b800)}
+input,select,textarea{width:100%;font:300 .9rem 'Poppins',sans-serif;padding:12px 14px;border:1px solid var(--b200);border-radius:10px;background:#fff;color:var(--ink)}
+input:focus,select:focus,textarea:focus{outline:2px solid var(--b400);border-color:transparent}
+form .btn{width:100%;margin-top:20px}
+.wishes{margin-top:26px;text-align:left;max-height:340px;overflow:auto}
+.wish{background:#fff;border:1px solid var(--b200);border-left:3px solid var(--gold);border-radius:10px;padding:12px 14px;margin-bottom:10px;animation:rise .6s ease both}
+.wish b{font-weight:500;color:var(--b800);font-size:.88rem}
+.wish small{color:var(--b600);font-size:.7rem;margin-left:6px}
+.wish p{font-size:.85rem;margin-top:3px}
+.bank-name{font-weight:500;color:var(--b800);letter-spacing:.05em}
+.rek{font:700 1.7rem 'Cormorant Garamond',serif;letter-spacing:.08em;color:var(--b800)}
+.bank .btn{margin-top:10px;padding:9px 20px;font-size:.75rem}
+
+footer{background:var(--b800);color:var(--b100);padding:56px 28px 100px;text-align:center;position:relative;overflow:hidden}
+footer h2{color:#fff;font-size:2rem}
+footer .eyebrow{color:var(--gold2)}
+footer small{opacity:.7;font-size:.72rem}
+
+nav{position:fixed;bottom:14px;left:50%;transform:translateX(-50%);z-index:50;display:flex;gap:2px;background:rgba(90,15,26,.94);padding:6px;border-radius:999px;backdrop-filter:blur(6px);box-shadow:0 8px 24px rgba(0,0,0,.25)}
+nav a{color:#fff;text-decoration:none;font-size:.7rem;padding:8px 13px;border-radius:999px;transition:.2s}
+nav a:hover{background:rgba(255,255,255,.18)}
+#toast{position:fixed;top:20px;left:50%;transform:translate(-50%,-80px);background:var(--b800);color:#fff;padding:10px 20px;border-radius:999px;font-size:.8rem;z-index:200;transition:.35s}
+#toast.show{transform:translate(-50%,0)}
+
+.reveal{opacity:0;transform:translateY(34px);transition:opacity .9s ease,transform .9s ease}
+.reveal.left{transform:translateX(-40px)} .reveal.right{transform:translateX(40px)} .reveal.zoomin{transform:scale(.88)}
+.reveal.in{opacity:1;transform:none}
+/* ---------- cover berlatar Ka'bah ---------- */
+#cover{align-items:flex-end;background:#1e0509;color:#fff;padding-bottom:36px;transition:opacity .8s .7s,visibility 0s 1.5s}
+#cover .bg{position:absolute;inset:0;background:url(najmi.webp) center 30%/cover;animation:kenburns 18s ease-in-out infinite alternate;transition:transform 1.5s ease-in}
+@keyframes kenburns{to{transform:scale(1.12)}}
+#cover.open .bg{animation:none;transform:scale(1.35)}
+#cover::before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(180deg,rgba(30,5,10,.45),rgba(30,5,10,0) 30%,rgba(70,10,20,.6) 58%,rgba(40,6,12,.96))}
+.door{display:none}
+#cover .cover-frame{background:rgba(70,10,20,.5);border-color:var(--gold2);outline-color:rgba(230,201,122,.5)}
+#cover .shine{background-image:linear-gradient(100deg,#fff 30%,var(--gold2) 50%,#fff 70%)}
+#cover .guest b{color:#fff}
+#cover .crescent{width:46px;height:46px}
+.photo img{object-position:50% 20%}
+
+/* ---------- galeri ---------- */
+.gal{columns:2;column-gap:10px;margin-top:22px}
+.gal figure{break-inside:avoid;margin:0 0 10px;border-radius:12px;overflow:hidden;border:3px solid #fff;outline:1px solid var(--gold);box-shadow:0 8px 20px rgba(90,15,26,.15);cursor:zoom-in;position:relative}
+.gal img{display:block;width:100%;height:auto;transition:transform .7s}
+.gal figure:hover img{transform:scale(1.08)}
+.gal figure::after{content:"";position:absolute;inset:0;background:linear-gradient(120deg,transparent 40%,rgba(255,255,255,.35) 50%,transparent 60%);transform:translateX(-100%);animation:glint 5s ease-in-out infinite}
+.gal figure:nth-child(2)::after{animation-delay:1s}.gal figure:nth-child(3)::after{animation-delay:2s}.gal figure:nth-child(4)::after{animation-delay:3s}.gal figure:nth-child(5)::after{animation-delay:4s}
+@keyframes glint{0%,60%{transform:translateX(-100%)}100%{transform:translateX(100%)}}
+#lb{position:fixed;inset:0;z-index:150;background:rgba(30,5,10,.92);display:none;align-items:center;justify-content:center;padding:20px;cursor:zoom-out}
+#lb.show{display:flex}
+#lb img{max-width:100%;max-height:100%;border-radius:10px;border:3px solid var(--gold2);animation:rise .4s ease}
+
+/* ---------- musik ---------- */
+#music{position:fixed;top:16px;right:16px;z-index:60;width:44px;height:44px;border-radius:50%;border:1px solid var(--gold2);background:rgba(90,15,26,.92);color:var(--gold2);font-size:1.2rem;cursor:pointer;display:grid;place-items:center}
+#music[hidden]{display:none}
+#music.playing{animation:spin 4s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+
+/* ---------- nuansa kerajaan: batik modern ---------- */
+@keyframes kdrift{to{background-position:80px 80px}}
+.mandala{position:absolute!important;left:50%;top:50%;width:420px;height:420px;margin:-210px 0 0 -210px;pointer-events:none;opacity:.6;color:var(--gold);z-index:0}
+.mandala svg{position:absolute;inset:0;width:100%;height:100%}
+.mandala .m1{animation:spin 70s linear infinite}
+.mandala .m2{animation:spin 45s linear infinite reverse}
+.mandala.big{width:640px;height:640px;margin:-320px 0 0 -320px;opacity:.16;color:var(--gold2)}
+.photo-wrap .ring,.photo-wrap .photo,.photo-wrap .badge{z-index:1}
+footer>:not(.mandala){position:relative}
+.tirai{position:absolute!important;top:0;width:32px;height:330px;z-index:3;transform-origin:50% 0;border-inline:2px solid var(--gold);
+  clip-path:polygon(0 0,100% 0,100% 95%,75% 100%,50% 95%,25% 100%,0 95%);animation:tirai 7s ease-in-out infinite;opacity:.95}
+.tirai::after{content:"";position:absolute;left:0;right:0;bottom:0;height:12px;background:linear-gradient(var(--gold2),var(--gold))}
+.tirai.l{left:0}.tirai.r{right:0;animation-delay:-3.5s}
+@keyframes tirai{0%,100%{transform:skewX(0) scaleY(1)}50%{transform:skewX(3.5deg) scaleY(1.025)}}
+section h2{background:linear-gradient(100deg,var(--b800) 35%,var(--gold) 50%,var(--b800) 65%);background-size:250% 100%;-webkit-background-clip:text;background-clip:text;color:transparent}
+footer h2{background-image:linear-gradient(100deg,#fff 35%,var(--gold2) 50%,#fff 65%)}
+.reveal.in h2,h2.reveal.in{animation:royal 1.3s ease both,shine 6s linear 1.3s infinite}
+@keyframes royal{from{letter-spacing:.28em;opacity:0;filter:blur(6px)}}
+.card h3{background:none;color:var(--b800);animation:none}
+.fact,.wish,.gal figure{transition:transform .35s,box-shadow .35s}
+.fact:hover{transform:translateY(-4px);box-shadow:0 10px 20px rgba(184,145,63,.25)}
+
+/* ---------- elemen tambahan ---------- */
+#prog{position:fixed;top:0;left:0;height:3px;width:0;background:linear-gradient(90deg,var(--gold),var(--gold2),var(--b400));z-index:300}
+.spark{position:fixed;z-index:300;pointer-events:none;width:12px;height:12px;background:var(--gold2);clip-path:polygon(50% 0,62% 38%,100% 50%,62% 62%,50% 100%,38% 62%,0 50%,38% 38%);animation:burst .85s ease-out forwards}
+@keyframes burst{to{transform:translate(var(--dx),var(--dy)) scale(0) rotate(200deg);opacity:0}}
+
+/* pelita gantung */
+.lantern{position:absolute!important;top:0;width:2px;height:var(--h);background:var(--gold);transform-origin:50% 0;animation:swing 4.5s ease-in-out infinite;z-index:2}
+.lantern b{position:absolute;top:100%;left:50%;width:28px;height:44px;margin-left:-14px;border-radius:50% 50% 14px 14px/36% 36% 14px 14px;
+  background:repeating-linear-gradient(90deg,rgba(90,15,26,.55) 0 2px,transparent 2px 7px),linear-gradient(90deg,#b8913f,#f6e3a5,#b8913f);
+  box-shadow:0 0 22px 7px rgba(230,201,122,.6);animation:flame 2.4s ease-in-out infinite}
+.lantern b::before{content:"";position:absolute;left:50%;top:-8px;width:10px;height:8px;margin-left:-5px;background:var(--gold);border-radius:4px 4px 0 0}
+@keyframes swing{0%,100%{transform:rotate(7deg)}50%{transform:rotate(-7deg)}}
+@keyframes flame{50%{box-shadow:0 0 34px 12px rgba(230,201,122,.85)}}
+
+/* siluet masjid */
+#hero{padding-bottom:120px}
+.skyline{position:absolute!important;left:0;right:0;bottom:-1px;width:100%;height:90px;fill:var(--b200);opacity:.75;animation:rise 1.8s ease both;pointer-events:none}
+
+/* pita berjalan */
+.marquee{background:var(--b800);color:var(--gold2);overflow:hidden;white-space:nowrap;padding:11px 0;font-size:.7rem;letter-spacing:.32em;text-transform:uppercase;border-block:1px solid var(--gold)}
+.marquee div{display:inline-block;animation:mq 30s linear infinite}
+@keyframes mq{to{transform:translateX(-50%)}}
+
+/* bingkai lengkung & hadis */
+.arch{margin-top:22px;padding:62px 26px 32px;border:2px solid var(--gold);border-radius:999px 999px 18px 18px;background:#fff;position:relative;outline:1px solid var(--b200);outline-offset:6px;box-shadow:0 14px 30px rgba(90,15,26,.12)}
+.arch::before{content:"✦";position:absolute;top:22px;left:0;right:0;text-align:center;color:var(--gold);font-size:1.4rem;animation:twinkle 2.4s ease-in-out infinite}
+
+/* garis waktu */
+.tl{position:relative;margin:30px auto 0;max-width:340px;text-align:left;padding-left:34px}
+.tl::before{content:"";position:absolute;left:11px;top:8px;bottom:8px;width:2px;background:linear-gradient(var(--gold),var(--b400));transform:scaleY(0);transform-origin:top;transition:transform 2s ease .3s}
+.tl.in::before{transform:scaleY(1)}
+.tl-item{position:relative;margin-bottom:24px}
+.tl-item .dot{position:absolute;left:-31px;top:8px;width:14px;height:14px;background:var(--gold);transform:rotate(45deg);box-shadow:0 0 0 5px rgba(184,145,63,.22);animation:ping 2.5s ease-in-out infinite}
+@keyframes ping{50%{box-shadow:0 0 0 11px rgba(184,145,63,0)}}
+.tl-box{background:#fff;border:1px solid var(--b200);border-radius:12px;padding:14px 18px}
+.tl-box small{display:block;font-size:.65rem;letter-spacing:.2em;text-transform:uppercase;color:var(--gold)}
+.tl-box b{font:700 1.5rem 'Cormorant Garamond',serif;color:var(--b800)}
+.tl-item.mid b{font-size:2.6rem;color:var(--gold);line-height:1}
+.tl-box p{font-size:.82rem;margin-top:2px}
+
+/* ttayangan foto lengkung */
+.slides{position:relative;width:260px;height:340px;margin:26px auto 14px;border-radius:999px 999px 24px 24px;overflow:hidden;border:5px solid #fff;outline:2px solid var(--gold);box-shadow:0 20px 40px rgba(90,15,26,.25)}
+.slides img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 25%;opacity:0;animation:slide4 20s infinite}
+.slides img:nth-child(2){animation-delay:5s}.slides img:nth-child(3){animation-delay:10s}.slides img:nth-child(4){animation-delay:15s}
+@keyframes slide4{0%{opacity:0;transform:scale(1.18)}5%{opacity:1}25%{opacity:1;transform:scale(1)}30%{opacity:0}100%{opacity:0}}
+
+/* ---------- gerbang ukir ---------- */
+#cover{transition:opacity .6s .6s,visibility 0s 1.3s}
+#gate{position:fixed;inset:0;z-index:99;perspective:1600px;overflow:hidden;visibility:hidden;pointer-events:none}
+#gate.show{visibility:visible}
+.leaf{position:absolute;top:0;bottom:0;width:50.5%;transition:transform 1.7s cubic-bezier(.65,0,.25,1);backface-visibility:hidden}
+.leaf.l{left:0;transform-origin:0 50%;border-right:3px solid var(--gold2)}
+.leaf.r{right:0;transform-origin:100% 50%;border-left:3px solid var(--gold2)}
+.leaf::after{content:"";position:absolute;top:50%;width:64px;height:64px;margin-top:-32px;border-radius:50%;border:3px solid var(--gold2);
+  background:radial-gradient(circle,var(--gold) 0 30%,transparent 32%),#5a0f1a;box-shadow:0 0 0 6px rgba(184,145,63,.4)}
+.leaf.l::after{right:10px}.leaf.r::after{left:10px}
+#gate.go .leaf.l{transform:rotateY(-112deg)}
+#gate.go .leaf.r{transform:rotateY(112deg)}
+
+/* bagian gelap, bunga, bingkai oval, kartu doa */
+.dark{color:var(--b100)}
+.dark p{color:var(--b100)}
+.dark .eyebrow{color:var(--gold2)}
+.dark h2{background-image:linear-gradient(100deg,#fff 35%,var(--gold2) 50%,#fff 65%)}
+.dark label{color:var(--b100)}
+.dark .wish p{color:var(--ink)}
+.bloom{position:absolute!important;bottom:0;width:130px;pointer-events:none;z-index:1;transform-origin:50% 100%;animation:sway2 6s ease-in-out infinite}
+.bloom svg{display:block;width:100%;height:auto}
+.bloom.l{left:-14px}.bloom.r{right:-14px;animation-delay:-3s}
+.bloom.r svg{transform:scaleX(-1)}
+@keyframes sway2{0%,100%{transform:rotate(-3.5deg)}50%{transform:rotate(3.5deg)}}
+.oval-wrap{position:relative;width:200px;margin:18px auto 22px}
+.oval-wrap .bloom{width:100px;bottom:-14px}
+.oval-wrap .bloom.l{left:-72px}.oval-wrap .bloom.r{right:-72px}
+.oval{position:relative;z-index:2;width:200px;height:270px;border-radius:50%;overflow:hidden;border:4px solid #fff;outline:2px solid var(--gold);outline-offset:5px;box-shadow:0 14px 30px rgba(90,15,26,.25)}
+.oval img{width:100%;height:100%;object-fit:cover;object-position:50% 18%;animation:zoom 12s ease-in-out infinite alternate}
+.doa{margin-top:26px;background:var(--b800);border:2px solid var(--gold);border-radius:18px;padding:28px 22px;position:relative;overflow:hidden;box-shadow:0 14px 30px rgba(90,15,26,.2)}
+.doa p{color:var(--b100);font-family:'Cormorant Garamond',serif;font-style:italic;font-size:1.2rem;line-height:1.5;margin-top:6px}
+
+/* ---------- cover diperkaya ---------- */
+#cover .rays{position:absolute;left:50%;top:24%;width:170vmax;height:170vmax;margin:-85vmax 0 0 -85vmax;z-index:0;pointer-events:none;
+  background:repeating-conic-gradient(rgba(230,201,122,.2) 0 5deg,transparent 5deg 16deg);animation:spin 90s linear infinite;
+  -webkit-mask-image:radial-gradient(circle,#000 0,transparent 42%);mask-image:radial-gradient(circle,#000 0,transparent 42%)}
+#cover .cframe{position:absolute;inset:40px 14px 14px;border:1px solid var(--gold2);z-index:3;pointer-events:none;box-shadow:inset 0 0 0 5px rgba(230,201,122,.14);animation:fadein 1.6s ease both}
+@keyframes fadein{from{opacity:0}}
+.cc{position:absolute;width:30px;height:30px;border:3px solid var(--gold2)}
+.cc::after{content:"";position:absolute;width:10px;height:10px;background:var(--gold2);transform:rotate(45deg);box-shadow:0 0 10px var(--gold2)}
+.cc.tl{top:-3px;left:-3px;border-right:0;border-bottom:0}.cc.tl::after{top:-7px;left:-7px}
+.cc.tr{top:-3px;right:-3px;border-left:0;border-bottom:0}.cc.tr::after{top:-7px;right:-7px}
+.cc.bl{bottom:-3px;left:-3px;border-right:0;border-top:0}.cc.bl::after{bottom:-7px;left:-7px}
+.cc.br{bottom:-3px;right:-3px;border-left:0;border-top:0}.cc.br::after{bottom:-7px;right:-7px}
+#cover .cband{position:absolute;left:0;right:0;top:0;z-index:3}
+#cover .cstars{position:absolute;inset:0;z-index:2;pointer-events:none}
+#cover .cm{width:540px;height:540px;margin:-270px 0 0 -270px;top:68%;opacity:.4;color:var(--gold2);z-index:2}
+#cover .lantern{z-index:3;top:28px}
+.shoot{position:absolute;top:14%;left:-12%;width:110px;height:2px;z-index:2;opacity:0;background:linear-gradient(90deg,transparent,#fff);animation:shoot 6s linear 2s infinite}
+@keyframes shoot{0%{transform:translate(0,0) rotate(24deg);opacity:0}5%{opacity:1}22%{transform:translate(120vw,54vw) rotate(24deg);opacity:0}100%{opacity:0}}
+#cover .crescent{filter:drop-shadow(0 0 10px rgba(230,201,122,.9))}
+#cover .cover-frame{padding:30px 22px 28px}
+#cover .cover-frame>div[style]{color:var(--gold2)!important}
+#cover .cover-frame>*{animation:rise 1s ease both}
+#cover .cover-frame>:nth-child(2){animation-delay:.2s}
+#cover .cover-frame>:nth-child(3){animation-delay:.35s}
+#cover .cover-frame>:nth-child(4){animation-delay:.9s}
+#cover .cover-frame>:nth-child(5){animation-delay:1.1s}
+#cover .cover-frame>:nth-child(6){animation-delay:1.2s}
+#cover .cover-frame>:nth-child(7){animation-delay:1.35s}
+#cover .cover-frame>:nth-child(8){animation-delay:1.5s}
+#cover h1.nm{font-size:3.9rem;line-height:1;color:#fff;margin:6px 0 2px;letter-spacing:.02em}
+.nm span{display:inline-block;opacity:0;animation:drop .9s cubic-bezier(.2,.9,.3,1.25) forwards,glowtxt 3.2s ease-in-out 2s infinite;animation-delay:calc(.45s + var(--i)*.13s),calc(2s + var(--i)*.2s)}
+@keyframes drop{from{opacity:0;transform:translateY(-46px) scale(1.5) rotate(-8deg);filter:blur(6px)}to{opacity:1;transform:none;filter:none}}
+@keyframes glowtxt{0%,100%{text-shadow:0 0 6px rgba(230,201,122,.3)}50%{text-shadow:0 0 22px rgba(230,201,122,1),0 0 4px #fff}}
+.cover-full{font-family:'Cormorant Garamond',serif;font-size:1.1rem;letter-spacing:.1em;color:var(--b100)}
+.cover-date{font-size:.7rem;letter-spacing:.32em;text-transform:uppercase;color:var(--gold2);margin-top:2px}
+#cover .guest{margin:18px 0 18px;border-top:1px solid rgba(230,201,122,.4);padding-top:14px;color:var(--b100)}
+#cover .guest b{font-family:'Cormorant Garamond',serif;font-size:1.75rem;font-weight:700;line-height:1.15;color:#fff;margin-top:2px;text-shadow:0 0 14px rgba(230,201,122,.5)}
+#openBtn{background:linear-gradient(135deg,#b8913f,#f1dc9b,#b8913f);color:#5a0f1a;position:relative;overflow:hidden;padding:14px 34px;font-weight:500}
+#openBtn:hover{background:linear-gradient(135deg,#c9a24e,#f6e6ae,#c9a24e);color:#5a0f1a}
+#openBtn::after{content:"";position:absolute;top:0;bottom:0;width:40%;left:-60%;background:linear-gradient(100deg,transparent,rgba(255,255,255,.7),transparent);animation:sweep 3s ease-in-out 2s infinite}
+@keyframes sweep{0%{left:-60%}60%,100%{left:130%}}
+
+/* ---------- nuansa elegan mewah ---------- */
+#cover .bg{background:url(foto-2.webp) center 16%/cover}
+.photo img{object-position:50% 30%}
+section{isolation:isolate}
+.cb{z-index:-1;top:0;bottom:auto;width:92px;opacity:.5;transform-origin:50% 0}
+.cb.l{left:-8px}.cb.r{right:-8px}
+.cb svg{transform:rotate(180deg)}
+.cb.r svg{transform:scaleX(-1) rotate(180deg)}
+#fx i.petal{border-radius:100% 0 100% 0;opacity:.85;box-shadow:inset -2px -2px 0 rgba(184,145,63,.3)}
+#fx .star{position:absolute!important;width:9px;height:9px}
+.eyebrow::before,.eyebrow::after{content:"";display:inline-block;width:24px;height:1px;background:currentColor;vertical-align:middle;margin:0 10px;opacity:.7}
+footer::before{content:"";position:absolute;inset:0;background:url(najmi.webp) center 28%/cover;opacity:.26}
+footer::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,var(--b800),rgba(90,15,26,.35) 40%,var(--b800))}
+footer>:not(.mandala):not(.bloom){z-index:1}
+.chip{display:inline-block;margin-left:8px;font-size:.66rem;letter-spacing:.06em;padding:2px 10px;border-radius:999px;vertical-align:middle}
+.chip.ok{background:#e4f1e8;color:#26603e}.chip.no{background:#f4e3e3;color:#7a3030}
+
+/* ---------- gerbang ukir (gebyok) & latar halaman ---------- */
+.gebyok{position:absolute!important;inset:0;z-index:3;pointer-events:none}
+.gp{position:absolute;top:0;bottom:0;width:30px;border-inline:2px solid var(--gold);box-shadow:inset 0 0 0 3px #5a0f1a,inset 0 0 0 4px var(--gold2)}
+.gp.l{left:0}.gp.r{right:0}
+.gl{position:absolute;left:0;right:0;top:0;height:130px;border-bottom:3px solid var(--gold2);
+  -webkit-mask:radial-gradient(ellipse 150px 92px at 50% 100%,transparent 98%,#000 100%);mask:radial-gradient(ellipse 150px 92px at 50% 100%,transparent 98%,#000 100%)}
+.gl::before{content:"";position:absolute;top:10px;left:50%;width:22px;height:22px;margin-left:-11px;background:var(--gold2);transform:rotate(45deg);box-shadow:0 0 16px var(--gold2);animation:pulse2 2.6s ease-in-out infinite}
+.ga{position:absolute;top:38px;left:50%;width:300px;height:92px;margin-left:-150px;border:3px solid var(--gold2);border-top:0;border-radius:0 0 150px 150px/0 0 92px 92px;box-shadow:0 8px 18px rgba(0,0,0,.18)}
+@keyframes pulse2{50%{box-shadow:0 0 28px 6px var(--gold2)}}
+.gf{z-index:5;opacity:1;top:0;bottom:auto;width:118px;transform-origin:50% 0}
+.gf.l{left:-4px}.gf.r{right:-4px}
+.gf svg{transform:rotate(180deg)}
+.gf.r svg{transform:scaleX(-1) rotate(180deg)}
+.tirai{display:none!important}
+#hero{padding-top:150px}
+#cover .gebyok{z-index:3}
+#cover .bloom:not(.gf){z-index:3}
+#cover .cframe,#cover .cband{display:none}
+.wrap{border-inline:1px solid rgba(184,145,63,.45);z-index:1}
+.side{position:fixed;bottom:-30px;width:min(24vw,300px);pointer-events:none;z-index:0;display:none;transform-origin:50% 100%;animation:sway2 7s ease-in-out infinite}
+.side.l{left:0}.side.r{right:0;animation-delay:-3.5s}
+.side svg{display:block;width:100%;height:auto}
+.side.r svg{transform:scaleX(-1)}
+@media (min-width:900px){.side{display:block}}
+
+/* ================= KONSEP: MAROON & EMAS KERAJAAN ================= */
+h2{font-family:'Playfair Display','Cormorant Garamond',serif;font-weight:700;font-size:1.9rem}
+.card h3{font-family:'Playfair Display',serif;font-size:1.5rem}
+#hero h1,#hero .shine{font-family:'Great Vibes',cursive;font-weight:400;font-size:3.5rem;line-height:1.1}
+#cover h1.nm,.nm span{font-family:'Great Vibes',cursive;font-weight:400}
+#cover h1.nm{font-size:4.6rem;color:var(--gold2)}
+#cover .bg{background:radial-gradient(circle at 50% 38%,#8a1f2f 0,#4a0c16 62%,#2a0509 100%);animation:none}
+#cover.open .bg{transform:none}
+#cover::before{background:none}
+#cover{align-items:center;justify-content:center;overflow-y:auto;padding:150px 20px 28px}
+#cover .cover-in{margin:auto}
+#cover .cover-frame{background:none!important;border:0;outline:0;backdrop-filter:none;padding:0}
+.carch{position:relative;width:min(58vw,230px);aspect-ratio:3/4;margin:0 auto 14px;border-radius:999px 999px 14px 14px;overflow:hidden;border:4px solid var(--gold2);box-shadow:0 0 0 6px rgba(230,201,122,.25),0 18px 40px rgba(0,0,0,.45)}
+.carch img{width:100%;height:100%;object-fit:cover;object-position:50% 14%;animation:zoom 14s ease-in-out infinite alternate}
+.carch-glow{position:absolute;inset:0;background:linear-gradient(120deg,transparent 40%,rgba(255,255,255,.35) 50%,transparent 60%);transform:translateX(-100%);animation:glint 5s ease-in-out infinite}
+#cover .cover-frame>div[style]{color:var(--gold2)!important}
+#cover .cover-full{color:#f0e2d0}
+#cover .guest{color:#f0e2d0;border-top-color:rgba(230,201,122,.45)}
+#hero{background:linear-gradient(180deg,#e9d3bb,#f3e6d4 45%,#fff)}
+.skyline{fill:#e2c9b0}
+.photo{outline-color:var(--gold)}
+.fact b,.tl-box b{color:var(--b800)}
+.mandala{color:var(--gold)}
+body{background-color:#f8f1e7}
+footer h2{background-image:linear-gradient(100deg,#fff 35%,var(--gold2) 50%,#fff 65%);background-size:250% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;-webkit-text-fill-color:transparent}
+footer p,footer .eyebrow{text-shadow:0 1px 8px rgba(30,5,10,.7)}
+#cover .bloom:not(.gf){width:84px;bottom:-12px;opacity:.95}
+#cover .cm{opacity:.18}
+#cover .guest{margin:14px 34px 16px}
+
+/* ================= ASET HIAS: LANGIT EMAS, MAGNOLIA, PAISLEY ================= */
+/* cover */
+#cover .bg{background:url(langit-sinar.webp) center/cover}
+#cover .rays{display:none}
+#cover{padding-top:80px}
+#cover .cover-frame>div[style]{color:#7a1a28!important}
+#cover h1.nm{color:#5a0f1a;text-shadow:0 2px 0 rgba(255,236,170,.85)}
+#cover .cover-full{color:#5a0f1a}
+#cover .cover-date{color:#7a1a28}
+#cover .guest{color:#5a0f1a;border-top-color:rgba(90,15,26,.35)}
+#cover .guest b{color:#5a0f1a;text-shadow:0 1px 0 rgba(255,236,170,.8)}
+#openBtn,#openBtn:hover{background:linear-gradient(135deg,#8a1f2f,#5a0f1a);color:#f6e3a5;border:1px solid #e6c97a}
+@keyframes glowtxt{0%,100%{text-shadow:0 2px 0 rgba(255,236,170,.85)}50%{text-shadow:0 0 18px rgba(255,214,102,1),0 2px 0 #fff3c4}}
+/* hero */
+#hero{background:url(langit-emas.webp) center/cover no-repeat;padding-top:70px;padding-bottom:270px}
+#hero .cloud,.skyline,#hero>.bloom{display:none}
+#hero .motif{opacity:.18}
+#hero .scroll{color:#5a0f1a}
+/* bunga & hiasan gambar (putih dicampur ke latar) */
+.bloom{mix-blend-mode:multiply}
+.bloom img{display:block;width:100%;height:auto}
+.bloom.r img{transform:scaleX(-1)}
+.cb{top:0;bottom:auto;width:92px;opacity:.95;z-index:0;transform-origin:50% 0}
+.cb.l{left:-30px}.cb.r{right:-30px}
+.dark>.cb{display:none}
+.oval-wrap .bloom{width:92px}
+.art{position:absolute;z-index:-1;pointer-events:none;mix-blend-mode:multiply}
+.art.ranting{top:0;right:-22%;width:90%;height:120px;object-fit:cover;object-position:50% 12%;opacity:.75}
+.art.ranting.dua{right:auto;left:-24%;object-position:50% 100%;height:120px;top:0}
+.art.paisley{width:40%;opacity:.85}
+.art.paisley.bl{bottom:0;left:0;transform:scaleX(-1)}
+.art.paisley.br{bottom:0;right:0}
+.art.paisley.tl{top:0;left:0;transform:rotate(180deg)}
+/* penutup */
+footer{background:url(langit-emas.webp) center bottom/cover no-repeat!important;animation:none!important;padding:56px 24px 340px;color:#4a0c16}
+footer::before,footer::after{display:none}
+footer .mandala.big{color:#7a1a28;opacity:.1}
+footer .gunungan{display:block;width:132px;margin:0 auto 6px;position:relative;z-index:1;animation:float 5s ease-in-out infinite;filter:drop-shadow(0 8px 10px rgba(60,20,20,.3))}
+footer .eyebrow{color:#7a1a28;text-shadow:none}
+footer h2,footer h2.reveal.in{background:none!important;color:#5a0f1a;-webkit-text-fill-color:#5a0f1a;text-shadow:0 2px 0 rgba(255,236,170,.9);animation:royal 1.3s ease both!important}
+footer p{color:#4a0c16;text-shadow:none}
+footer .serif{font-size:1.3rem;line-height:1.35;color:#5a0f1a;text-wrap:balance;padding-inline:6px}
+footer small{color:#5a0f1a;opacity:.8}
+footer .reveal{opacity:1;transform:none}
+footer .divider{background:linear-gradient(90deg,transparent,#7a1a28,transparent)}
+footer .divider::after{background:#7a1a28}
+
+/* ================= ANIMASI LANJUTAN ================= */
+@property --px{syntax:'<length>';inherits:false;initial-value:0px}
+@property --py{syntax:'<length>';inherits:false;initial-value:0px}
+@keyframes skypan{from{--px:-26px}to{--px:26px}}
+@keyframes sweepbg{0%{transform:translateX(-110%)}55%,100%{transform:translateX(110%)}}
+@keyframes branch{0%,100%{rotate:-2deg}50%{rotate:2.5deg}}
+@keyframes breathe{50%{scale:1.05}}
+@keyframes gsway{0%,100%{rotate:-3deg}50%{rotate:3deg}}
+@keyframes gglow{50%{filter:drop-shadow(0 0 20px rgba(255,214,102,.95))}}
+@keyframes dalang{0%,100%{rotate:-4deg;translate:0 0}50%{rotate:5deg;translate:-8px 0}}
+@keyframes draw{to{width:96px}}
+
+/* langit bergerak: geser pelan, paralaks, berkas cahaya, kilau */
+#hero{background-position:calc(50% + var(--px)) var(--py);animation:skypan 22s ease-in-out infinite alternate}
+#hero::before{content:"";position:absolute;left:50%;top:24%;width:150vmax;height:150vmax;margin:-75vmax 0 0 -75vmax;pointer-events:none;
+  background:repeating-conic-gradient(rgba(255,244,190,.3) 0 5deg,transparent 5deg 16deg);animation:spin 100s linear infinite;
+  -webkit-mask-image:radial-gradient(circle,#000 0,transparent 40%);mask-image:radial-gradient(circle,#000 0,transparent 40%)}
+#hero::after{content:"";position:absolute;inset:0;pointer-events:none;background:linear-gradient(110deg,transparent 40%,rgba(255,244,200,.38) 50%,transparent 60%);animation:sweepbg 10s ease-in-out infinite}
+#hero .cloud{display:block;background:rgba(255,248,224,.55);filter:blur(3px)}
+#cover .bg{animation:kenburns 18s ease-in-out infinite alternate}
+#cover .cloud{background:rgba(255,248,224,.5);filter:blur(3px);z-index:1}
+#cfx{position:absolute;inset:0;overflow:hidden;pointer-events:none;z-index:2}
+#cfx i{position:absolute;top:-30px;width:var(--s);height:var(--s);background:var(--c);border-radius:100% 0 100% 0;opacity:.85;animation:fall var(--t) linear var(--d) infinite}
+footer{background-position:calc(50% + var(--px)) calc(100% + var(--py))!important;animation:skypan 26s ease-in-out infinite alternate!important}
+
+/* bunga mekar & ranting bergoyang, paisley bernapas */
+.bloom img{transition:scale 1.8s cubic-bezier(.2,.9,.3,1.3),rotate 1.8s ease,opacity 1.2s}
+.bloom:not(.go) img{scale:.15;rotate:-50deg;opacity:0}
+.art{transition:translate 1.6s ease,opacity 1.6s}
+.art:not(.go){opacity:0;translate:0 -36px}
+.art.ranting{transform-origin:100% 0;animation:branch 8s ease-in-out infinite}
+.art.ranting.dua{transform-origin:0 0}
+.art.paisley{animation:breathe 9s ease-in-out infinite}
+.art.paisley.bl{transform-origin:0 100%}.art.paisley.br{transform-origin:100% 100%}.art.paisley.tl{transform-origin:0 0}
+
+/* gunungan melayang bersinar, wayang menari */
+footer .gunungan{animation:float 5s ease-in-out infinite,gsway 6s ease-in-out infinite,gglow 3.2s ease-in-out infinite}
+footer .wayang{position:absolute!important;bottom:56px;right:4px;height:230px;width:auto;z-index:1;mix-blend-mode:multiply;transform-origin:50% 100%;animation:dalang 5s ease-in-out infinite;pointer-events:none}
+
+/* masuk bertahap */
+.tl.in .tl-item{animation:rise .8s ease both}
+.tl.in .tl-item:nth-child(1){animation-delay:.35s}.tl.in .tl-item:nth-child(2){animation-delay:.9s}.tl.in .tl-item:nth-child(3){animation-delay:1.45s}
+.reveal.in .fact{animation:rise .8s ease both}.reveal.in .fact:nth-child(2){animation-delay:.25s}
+.card.in .row{animation:rise .7s ease both}.card.in .row:nth-of-type(1){animation-delay:.25s}.card.in .row:nth-of-type(2){animation-delay:.5s}.card.in .row:nth-of-type(3){animation-delay:.75s}
+.gal figure:nth-child(2n){transition-delay:.18s}
+.reveal.in h2::after,h2.reveal.in::after{content:"";display:block;width:0;height:2px;margin:10px auto 0;background:linear-gradient(90deg,transparent,var(--gold),transparent);animation:draw 1.2s ease .9s forwards}
+
+/* ================= KEHALUSAN GERAK ================= */
+:root{--ease-out:cubic-bezier(.22,1,.36,1);--ease-io:cubic-bezier(.65,0,.35,1)}
+/* kurva gerak yang lebih lembut */
+.reveal{transition:opacity 1.3s var(--ease-out),transform 1.3s var(--ease-out)}
+.btn{transition:transform .5s var(--ease-out),background-color .35s ease,box-shadow .5s var(--ease-out),color .3s ease}
+.btn:active{transform:scale(.97)}
+nav{backdrop-filter:none;-webkit-backdrop-filter:none;background:rgba(90,15,26,.96)}
+nav a{transition:background-color .35s ease,transform .45s var(--ease-out)}
+nav a:hover{transform:translateY(-2px)}
+.cd b.bump{animation:bump .8s var(--ease-out)}
+.fact,.wish,.gal figure{transition:transform .6s var(--ease-out),box-shadow .6s var(--ease-out)}
+.gal img{transition:transform 1.2s var(--ease-out)}
+.leaf{transition:transform 2.4s cubic-bezier(.77,0,.18,1)}
+#cover{transition:opacity 1s .5s ease,visibility 0s 1.6s}
+#gate::before{content:"";position:absolute;inset:0;background:radial-gradient(circle at 50% 50%,rgba(255,236,170,.95),rgba(255,236,170,0) 62%);opacity:0;pointer-events:none}
+#gate.go::before{animation:lightfade 2.6s ease forwards}
+@keyframes lightfade{0%{opacity:.95}100%{opacity:0}}
+
+/* ringan di perangkat: tanpa animasi latar yang memberatkan */
+.alt,.dark{animation:none!important}
+.motif{animation:none}
+#hero .cloud,#cover .cloud{filter:none}
+.lantern,.bloom,.photo,.cloud,.wayang,.gunungan,.art{will-change:transform}
+.paused,.paused *,.paused::before,.paused::after,.paused *::before,.paused *::after{animation-play-state:paused!important}
+
+/* langit sebagai lapisan sendiri (digerakkan GPU) */
+#hero{background:#f3d9a8!important;animation:none!important}
+footer{background:#f0c880!important;animation:none!important}
+.sky{position:absolute!important;left:0;right:0;top:-70px;bottom:-70px;z-index:0!important;pointer-events:none;will-change:transform,translate;animation:skydrift 26s ease-in-out infinite alternate}
+.sky.top{background:url(langit-emas.webp) center top/cover no-repeat}
+.sky.bottom{background:url(langit-emas.webp) center bottom/cover no-repeat}
+@keyframes skydrift{from{transform:scale(1.06) translateX(-14px)}to{transform:scale(1.1) translateX(14px)}}
+
+/* masuk halus: isi halaman utama muncul berurutan setelah gerbang terbuka */
+.hc{transition:opacity 1.5s var(--ease-out),translate 1.5s var(--ease-out);transition-delay:calc(var(--i,0)*.16s)}
+.pre .hc{opacity:0;translate:0 28px}
+/* teks doa muncul kata demi kata */
+.w{display:inline-block;opacity:0;translate:0 .6em;filter:blur(4px);transition:opacity 1s var(--ease-out),translate 1s var(--ease-out),filter 1s var(--ease-out);transition-delay:calc(var(--i)*.05s + .2s)}
+.in .w{opacity:1;translate:0 0;filter:none}
+
+/* ================= ASET BARU: PINTU, PILAR, BURUNG, DAUN, AWAN BATIK, LILI ================= */
+/* pintu kayu sebagai gerbang pembuka: terbuka lalu kamera "masuk" ke dalam */
+#gate{background:url(langit-sinar.webp) center/cover;transition:opacity 1.3s ease}
+#gate.fade{opacity:0}
+#gate.go::before{animation:lightin 2s ease forwards}
+@keyframes lightin{from{opacity:0}to{opacity:1}}
+.door-wrap{position:absolute;left:50%;top:50%;width:min(78vw,330px);aspect-ratio:745/985;translate:-50% -50%;perspective:1100px;transition:scale 3.2s cubic-bezier(.65,0,.35,1);filter:drop-shadow(0 18px 28px rgba(60,20,10,.45))}
+#gate.go .door-wrap{scale:2.7}
+.dleaf{position:absolute;top:0;bottom:0;width:50%;background:url(pintu.webp) no-repeat;background-size:200% 100%;backface-visibility:hidden;transition:transform 2.4s cubic-bezier(.77,0,.18,1)}
+.dleaf.l{left:0;background-position:0 0;transform-origin:0 50%}
+.dleaf.r{right:0;background-position:100% 0;transform-origin:100% 50%}
+#gate.go .dleaf.l{transform:rotateY(-100deg)}
+#gate.go .dleaf.r{transform:rotateY(100deg)}
+/* pilar gunungan & wayang mengapit foto di cover */
+.carch-wrap{position:relative;width:min(58vw,230px);margin:0 auto 14px}
+.carch-wrap .carch{width:100%;margin:0}
+.pilar{position:absolute;bottom:0;height:250px;width:auto;pointer-events:none;transform-origin:50% 100%;animation:pilarsway 7s ease-in-out infinite;filter:drop-shadow(0 6px 8px rgba(60,20,10,.28))}
+.pilar.l{right:calc(100% + 2px)}
+.pilar.r{left:calc(100% + 2px);animation-delay:-3.5s}
+@keyframes pilarsway{0%,100%{rotate:-1.3deg}50%{rotate:1.3deg}}
+/* burung terbang, daun gugur, awan batik melayang */
+.burung{position:absolute!important;left:-110px;z-index:1;pointer-events:none;animation:terbang 26s linear infinite,kepak 1.3s ease-in-out infinite;will-change:transform}
+.burung.kecil{opacity:.85}
+@keyframes terbang{from{translate:0 0}to{translate:580px -70px}}
+@keyframes kepak{0%,100%{scale:1 1;rotate:-3deg}50%{scale:1 .88;rotate:3deg}}
+.daun{position:absolute;top:-60px;width:var(--s);height:auto;opacity:.92;pointer-events:none;animation:fall var(--t) linear var(--d) infinite}
+.awan-batik{position:absolute!important;left:-170px;z-index:1;pointer-events:none;opacity:.5;animation:cloud 75s linear infinite}
+/* lili cat air */
+.art.lili{width:88px;opacity:.95;transform-origin:50% 100%;animation:branch 8s ease-in-out infinite}
+.art.lili.ka{top:4px;right:-6px}
+.art.lili.ki{bottom:6px;left:-6px;transform:scaleX(-1)}
+/* ukuran hiasan diselaraskan */
+.cb{width:80px}
+.art.paisley{width:36%}
+.oval-wrap .bloom{width:84px}
+
+/* warna cadangan terang: tulisan marun tetap terbaca walau gambar latar gagal termuat */
+#cover{background:linear-gradient(180deg,#c98aa0 0%,#f2a65a 42%,#f9d99c 100%)!important}
+#cover .bg{background-color:transparent}
+#gate{background-color:#f2b46a}
+
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.reveal{opacity:1;transform:none}#fx{display:none}}
+</style>
+<div id="fx"></div>
+<div id="prog"></div>
+<div id="gate"><div class="door-wrap"><i class="dleaf l"></i><i class="dleaf r"></i></div></div>
+<div id="toast"></div>
+<div id="lb"><img alt=""></div>
+<audio id="bgm" src="musik.mp3" loop preload="none"></audio>
+<button id="music" hidden aria-label="Putar atau jeda musik">♪</button>
+
+<!-- COVER -->
+<div id="cover">
+  <div class="bg"></div>
+  <div class="rays"></div>
+  <div class="cm mandala" data-m></div>
+  <div class="cstars" id="cstars"></div>
+  <i class="shoot"></i>
+  <div class="cframe"><i class="cc tl"></i><i class="cc tr"></i><i class="cc bl"></i><i class="cc br"></i></div>
+  <div class="band cband"></div>
+  <div class="lantern" style="left:30px;--h:70px"><b></b></div>
+  <div class="lantern" style="right:30px;--h:120px;animation-delay:-2.2s"><b></b></div>
+  <div class="cover-in">
+    <div class="cover-frame">
+      <div class="carch-wrap">
+        <img class="pilar l" src="pilar-kiri.webp" alt="">
+        <div class="carch"><img src="foto-2.webp" alt="Najmi Mumtaza Rabbani"><i class="carch-glow"></i></div>
+        <img class="pilar r" src="pilar-kanan.webp" alt="">
+      </div>
+      <div style="font-size:.7rem;letter-spacing:.35em;text-transform:uppercase;color:var(--gold);font-weight:500">Walimatul Khitan</div>
+      <h1 class="serif nm" id="nm"></h1>
+      <div class="divider"></div>
+      <div class="cover-full" data-k="namaLengkap"></div>
+      <div class="cover-date" data-k="tanggalPendek"></div>
+      <div class="guest">Kepada Yth. Bapak/Ibu/Saudara/i<b id="guestName">Tamu Undangan</b></div>
+      <button class="btn glow" id="openBtn">Buka Undangan</button>
+    </div>
+  </div>
+</div>
+
+<div class="side l" data-f></div><div class="side r" data-f></div>
+<div class="wrap">
+
+  <!-- HERO -->
+  <section id="hero">
+    <div class="motif"></div>
+    <i class="tirai l"></i><i class="tirai r"></i>
+    <div class="lantern" style="left:58px;--h:80px"><b></b></div>
+    <div class="lantern" style="right:58px;--h:135px;animation-delay:-2.2s"><b></b></div>
+    <i class="cloud c1"></i><i class="cloud c2"></i>
+    <i class="star" style="top:60px;left:12%"></i><i class="star" style="top:120px;right:10%;animation-delay:.8s"></i>
+    <i class="star" style="top:320px;left:6%;animation-delay:1.4s"></i><i class="star" style="top:380px;right:7%;animation-delay:.3s"></i>
+    <div class="bismillah">بِسْمِ اللَّهِ الرَّحْمَنِ الرَّحِيمِ</div>
+    <div class="eyebrow" style="margin-top:6px">Walimatul Khitan</div>
+    <div class="photo-wrap">
+      <div class="mandala" data-m></div>
+      <div class="ring r2"></div><div class="ring"></div>
+      <div class="photo"><img src="foto-3.webp" alt="Najmi Mumtaza Rabbani"></div>
+      <div class="badge">Putra Kami</div>
+    </div>
+    <h1 class="serif shine" data-k="namaLengkap"></h1>
+    <p data-k="tanggalPanjang" style="font-weight:500;color:var(--b800)"></p>
+    <div class="cd">
+      <div><b id="d">0</b><span>Hari</span></div>
+      <div><b id="h">0</b><span>Jam</span></div>
+      <div><b id="m">0</b><span>Menit</span></div>
+      <div><b id="s">0</b><span>Detik</span></div>
+    </div>
+    <div class="scroll">GULIR</div>
+    <div class="bloom l" data-f style="bottom:26px"></div><div class="bloom r" data-f style="bottom:26px"></div>
+    <svg class="skyline" viewBox="0 0 480 90" preserveAspectRatio="none" aria-hidden="true"><path d="M0 90V66h30V50q10-18 20 0v16h20V40l4-12 4 12v26h22V58q16-30 32 0v8h18V44q8-20 16 0v22h30V30l5-16 5 16v36h26V56q22-36 44 0v10h24V42l4-12 4 12v24h26V54q14-24 28 0v12h20V62h26V46q10-16 20 0v20h24V90Z"/></svg>
+  </section>
+  <div class="band"></div>
+
+  <div class="marquee"><div id="mq"></div></div>
+
+  <!-- PEMBUKA -->
+  <section class="reveal">
+    <div class="eyebrow">Assalamu'alaikum Warahmatullahi Wabarakatuh</div>
+    <h2>Dengan Rahmat Allah</h2>
+    <p>Dengan memohon rahmat dan ridha Allah SWT, kami bermaksud mengkhitankan putra kami sebagai bagian dari sunnah Rasulullah ﷺ dan bentuk syukur atas tumbuhnya buah hati kami.</p>
+    <div class="divider"></div>
+    <p class="ayat">“Dan orang-orang yang berkata: Ya Tuhan kami, anugerahkanlah kepada kami pasangan dan keturunan sebagai penyenang hati kami…”</p>
+    <p style="margin-top:6px;font-size:.78rem">(QS. Al-Furqan: 74)</p>
+  </section>
+
+  <!-- FITRAH -->
+  <section class="alt reveal">
+    <div class="eyebrow">Sunnah Fitrah</div>
+    <div class="arch">
+      <p class="ayat">“Fitrah itu ada lima: khitan, mencukur bulu kemaluan, memotong kumis, memotong kuku, dan mencabut bulu ketiak.”</p>
+      <p style="font-size:.78rem;margin-top:8px">(HR. Bukhari dan Muslim)</p>
+    </div>
+    <div class="doa reveal zoomin">
+      <div class="eyebrow">Doa Orang Tua</div>
+      <p>“Ya Allah, jadikanlah ia anak yang sehat dan sempurna, berakal cerdas, dan berilmu lagi beramal.”</p>
+    </div>
+  </section>
+
+  <!-- ANAK -->
+  <section>
+    <div class="reveal zoomin">
+      <div class="eyebrow">Putra Kami</div>
+      <h2 data-k="namaLengkap"></h2>
+      <div class="oval-wrap">
+        <div class="bloom l" data-f></div><div class="bloom r" data-f></div>
+        <div class="oval"><img loading="lazy" src="foto-4.webp" alt="Najmi Mumtaza Rabbani"></div>
+      </div>
+      <p>Putra dari</p>
+      <div class="ortu" id="ortu"></div>
+      <div class="facts">
+        <div class="fact"><small>Lahir</small><b data-k="lahir"></b></div>
+        <div class="fact"><small>Khitanan</small><b data-k="tanggalPendek"></b></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PERJALANAN -->
+  <section class="alt" id="perjalanan">
+    <div class="reveal">
+      <div class="eyebrow">Perjalanan</div>
+      <h2>Tumbuh Bersama Doa</h2>
+    </div>
+    <div class="tl reveal">
+      <div class="tl-item"><i class="dot"></i><div class="tl-box"><small>Lahir</small><b data-k="lahir"></b><p>Najmi hadir sebagai anugerah bagi keluarga.</p></div></div>
+      <div class="tl-item mid"><i class="dot"></i><div class="tl-box"><b class="count" data-to="5">0</b> <span>tahun</span><p>Tumbuh dengan kasih sayang dan doa.</p></div></div>
+      <div class="tl-item"><i class="dot"></i><div class="tl-box"><small>Khitanan</small><b data-k="tanggalPendek"></b><p>Hari yang kami nantikan bersama keluarga dan sahabat.</p></div></div>
+    </div>
+  </section>
+
+  <!-- GALERI -->
+  <section id="galeri" class="dark">
+    <div class="reveal">
+      <div class="eyebrow">Galeri</div>
+      <h2>Momen Najmi</h2>
+      <p>Najmi dalam busana adat. Ketuk foto untuk memperbesar.</p>
+    </div>
+    <div class="slides reveal zoomin">
+      <img src="foto-3.webp" alt="Najmi duduk memegang keris">
+      <img src="foto-4.webp" alt="Najmi bersandar di meja">
+      <img src="foto-5.webp" alt="Najmi memberi hormat">
+      <img src="foto-2.webp" alt="Najmi berdiri berbusana adat">
+    </div>
+    <div class="gal">
+      <figure class="reveal zoomin"><img loading="lazy" src="foto-2.webp" alt="Najmi berbusana adat"></figure>
+      <figure class="reveal zoomin"><img loading="lazy" src="foto-3.webp" alt="Najmi duduk memegang keris"></figure>
+      <figure class="reveal zoomin"><img loading="lazy" src="foto-4.webp" alt="Najmi bersandar di meja"></figure>
+      <figure class="reveal zoomin"><img loading="lazy" src="foto-5.webp" alt="Najmi memegang songkok"></figure>    </div>
+  </section>
+  <div class="band"></div>
+
+  <!-- ACARA -->
+  <section>
+    <div class="reveal">
+      <div class="eyebrow">Save The Date</div>
+      <h2>Waktu &amp; Tempat</h2>
+    </div>
+    <div class="card reveal zoomin">
+      <h3>Acara Khitanan</h3>
+      <div class="divider"></div>
+      <div class="row"><div class="ico"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg></div><div><b>Tanggal</b><span data-k="tanggalPanjang"></span></div></div>
+      <div class="row"><div class="ico"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></div><div><b>Waktu</b><span data-k="jam"></span></div></div>
+      <div class="row"><div class="ico"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 21s7-6.2 7-11.5A7 7 0 0 0 5 9.5C5 14.800 12 21 12 21Z"/><circle cx="12" cy="9.500" r="2.500"/></svg></div><div><b data-k="lokasiNama"></b><span data-k="lokasiAlamat"></span></div></div>
+      <div class="acts">
+        <a class="btn" id="mapBtn" target="_blank" rel="noopener">Lihat Peta</a>
+        <a class="btn ghost" id="calBtn" target="_blank" rel="noopener">Simpan ke Kalender</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- UCAPAN -->
+  <section class="reveal right dark" id="ucapan">
+    <div class="eyebrow">RSVP</div>
+    <h2>Konfirmasi Kehadiran</h2>
+    <p>Mohon konfirmasi kehadiran Bapak/Ibu/Saudara/i dan sampaikan ucapan serta doa untuk Najmi.</p>
+    <form id="wishForm">
+      <label for="wNama">Nama</label><input id="wNama" required placeholder="Nama lengkap">
+      <label for="wHadir">Konfirmasi kehadiran</label>
+      <select id="wHadir"><option>Insya Allah hadir</option><option>Mohon maaf, tidak bisa hadir</option></select>
+      <label for="wJumlah">Jumlah yang hadir</label>
+      <select id="wJumlah"><option>1</option><option>2</option><option>3</option><option>4</option><option>5</option><option>6</option><option>7</option><option>8</option><option>9</option><option>10</option></select>
+      <label for="wPesan">Ucapan &amp; doa</label><textarea id="wPesan" rows="4" required placeholder="Tuliskan doa terbaik untuk Najmi…"></textarea>
+      <button class="btn gold" type="submit">Kirim Konfirmasi</button>
+    </form>
+    <div class="wishes" id="wishes"></div>
+  </section>
+
+  <!-- HADIAH -->
+  <section class="alt reveal zoomin" id="hadiah">
+    <div class="eyebrow">Tanda Kasih</div>
+    <h2>Amplop Digital</h2>
+    <p>Kehadiran dan doa Anda sudah menjadi hadiah terindah. Namun bila ingin memberikan tanda kasih, dapat melalui rekening berikut.</p>
+    <div id="banks"></div>
+  </section>
+
+  <!-- PENUTUP -->
+  <div class="band"></div>
+  <footer>
+    <div class="mandala big" data-m></div>
+    <img class="gunungan" src="gunungan.webp" alt="">
+    <img class="wayang" src="wayang.webp" alt="">
+    <div class="eyebrow reveal">Terima Kasih</div>
+    <h2 class="reveal">Mohon Doa Restu</h2>
+    <p class="reveal">Merupakan kebahagiaan dan kehormatan bagi kami apabila Bapak/Ibu/Saudara/i berkenan hadir dan memberikan doa restu.</p>
+    <div class="divider"></div>
+    <p>Wassalamu'alaikum Warahmatullahi Wabarakatuh</p>
+    <p class="serif" style="font-size:1.4rem;margin-top:18px">Keluarga <span data-k="keluarga"></span></p>
+    <small style="display:block;margin-top:28px">Dibuat dengan ♥</small>
+  </footer>
+</div>
+
+<nav>
+  <a href="#hero">Beranda</a><a href="#galeri">Galeri</a><a href="#ucapan">RSVP</a><a href="#hadiah">Hadiah</a>
+</nav>
+
+<script>
+document.body.classList.add('locked');
+/* ====== UBAH DATA DI SINI ====== */
+const CONFIG = {
+  nama: "Najmi",
+  namaLengkap: "Najmi Mumtaza Rabbani",
+  ayah: "",                              // isi nama ayah bila ingin ditampilkan
+  ibu: "Ibu Yulianti S (Yanti Siner)",
+  keluarga: "Besar Ibu Yulianti S (Yanti Siner)",
+  lahir: "25 Desember 2021",
+  tanggalPanjang: "Sabtu, 26 Desember 2026",
+  tanggalPendek: "26 Desember 2026",
+  jam: "Pukul 10.00 WIB – Selesai",
+  mulai: "2026-12-26T10:00:00+07:00",
+  selesai: "2026-12-26T13:00:00+07:00",
+  lokasiNama: "Kediaman Keluarga",
+  lokasiAlamat: "Gg. Delima No. 51, RT 003/RW 002, Duren Jaya, Kec. Bekasi Timur, Kota Bekasi, Jawa Barat 17111",
+  petaUrl: "https://www.google.com/maps/search/?api=1&query=Gg.+Delima+No.51+Duren+Jaya+Bekasi+Timur+Kota+Bekasi+17111",
+  whatsapp: "",                          // contoh: "6281234567890". Kosong = RSVP disembunyikan
+  rekening: [
+    { bank: "Bank BRI", norek: "0139 0108 6959 501", atasNama: "Yulianti S" },
+    { bank: "DANA",     norek: "0857 1120 8289",      atasNama: "Nadira Putri Redi Yanti" }
+  ]                                      // Kosong = Amplop Digital disembunyikan
+};
+/* ================================= */
+
+const $ = id => document.getElementById(id);
+document.querySelectorAll('[data-k]').forEach(e => e.textContent = CONFIG[e.dataset.k]);
+$('ortu').innerHTML = [CONFIG.ayah, CONFIG.ibu].filter(Boolean).join('<br>&amp;<br>');
+function hideSection(id){ $(id).remove(); document.querySelector(`nav a[href="#${id}"]`).remove(); }
+$('nm').innerHTML = [...CONFIG.nama].map((c,i) => `<span style="--i:${i}">${c}</span>`).join('');
+$('nm').setAttribute('aria-label', CONFIG.nama);
+for (let i = 0; i < 26; i++) {
+  const s = document.createElement('i');
+  s.className = 'star';
+  s.style.cssText = `top:${4 + Math.random()*60}%;left:${Math.random()*100}%;animation-delay:${(Math.random()*2.4).toFixed(2)}s;transform:scale(${.5 + Math.random()})`;
+  $('cstars').appendChild(s);
+}
+if (!CONFIG.rekening.length) hideSection('hadiah');
+
+let hashName = '';
+try { hashName = decodeURIComponent((location.hash || '').slice(1)).replace(/-/g, ' ').trim(); } catch (e) {}
+const to = new URLSearchParams(location.search).get('to') || hashName;
+if (to) $('guestName').textContent = to;
+if ($('rNama')) $('rNama').value = to || '';
+
+// ---- hiasan batik modern (dibuat lewat kode agar ringan) ----
+const enc = s => 'url("data:image/svg+xml,' + encodeURIComponent(s) + '")';
+const kawung = (c,o) => enc(`<svg xmlns='http://www.w3.org/2000/svg' width='40' height='40' viewBox='0 0 40 40'><g fill='none' stroke='${c}' stroke-opacity='${o}' stroke-width='1'><ellipse cx='20' cy='9' rx='5' ry='9'/><ellipse cx='20' cy='31' rx='5' ry='9'/><ellipse cx='9' cy='20' rx='9' ry='5'/><ellipse cx='31' cy='20' rx='9' ry='5'/></g><circle cx='20' cy='20' r='2' fill='${c}' fill-opacity='${o}'/></svg>`);
+const corner = (c,t) => enc(`<svg xmlns='http://www.w3.org/2000/svg' width='34' height='34' viewBox='0 0 34 34'><g transform='${t}' fill='none' stroke='${c}' stroke-width='1.6' stroke-linecap='round'><path d='M2 2h18M2 2v18'/><path d='M2 12c6 0 10-4 10-10'/><circle cx='8' cy='8' r='2' fill='${c}'/><path d='M22 2l3 3-3 3M2 22l3 3 3-3'/></g></svg>`);
+const corners = c => [['translate(0 0)','top 8px left 8px'],['translate(34 0) scale(-1 1)','top 8px right 8px'],['translate(0 34) scale(1 -1)','bottom 8px left 8px'],['translate(34 34) scale(-1 -1)','bottom 8px right 8px']]
+  .map(([t,p]) => `${corner(c,t)} ${p}/30px no-repeat`).join(',');
+const awan = () => enc(`<svg xmlns='http://www.w3.org/2000/svg' width='160' height='100' viewBox='0 0 160 100'><g fill='none' stroke='#b8913f' stroke-opacity='.3' stroke-width='1.2' stroke-linecap='round'><path d='M10 60c0-14 16-18 24-10 4-14 28-12 30 4 12-4 20 8 12 16'/><path d='M22 58c2-6 8-8 12-4M40 52c2-6 10-6 14-2'/><path d='M90 30c0-12 14-16 22-8 4-12 26-10 28 4 10-4 18 6 10 14'/><path d='M102 28c2-6 8-7 12-3'/></g></svg>`);
+const batik = document.createElement('style');
+batik.textContent = `
+.alt{background:var(--b50) ${kawung('#b8913f','.3')};background-size:40px;animation:kdrift 60s linear infinite}
+.card::after{background:${corners('#b8913f')},#fff}
+#cover .cover-frame{background:${corners('#e6c97a')},rgba(70,10,20,.5)}
+footer{background:var(--b800) ${kawung('#e6c97a','.24')};background-size:40px;animation:kdrift 60s linear infinite}
+.tirai{background:${kawung('#e6c97a','.8')},linear-gradient(180deg,#5a0f1a,#7a1a28);background-size:40px,auto}
+.leaf{background:${kawung('#e6c97a','.6')},linear-gradient(180deg,#3f0a12,#7a1a28);background-size:40px,auto;box-shadow:inset 0 0 0 7px #5a0f1a,inset 0 0 0 9px #b8913f}
+.dark{background:var(--b800) ${kawung('#e6c97a','.2')};background-size:40px;animation:kdrift 60s linear infinite}
+.gp{background:${kawung('#e6c97a','.65')},linear-gradient(90deg,#3f0a12,#7a1a28,#3f0a12);background-size:40px,auto}
+.gl{background:${kawung('#e6c97a','.6')},linear-gradient(180deg,#3f0a12,#7a1a28);background-size:40px,auto}
+body{background:var(--b50) ${awan()};background-size:160px 100px}`;
+document.head.appendChild(batik);
+function mandala(){
+  let a='', b='';
+  for (let i=0;i<12;i++) a += `<ellipse cx='0' cy='-70' rx='13' ry='28' transform='rotate(${i*30})'/><path d='M0 -104l4 5-4 5-4-5z' fill='currentColor' transform='rotate(${i*30})'/>`;
+  for (let i=0;i<8;i++) b += `<ellipse cx='0' cy='-34' rx='8' ry='18' transform='rotate(${i*45})'/>`;
+  const s = 'viewBox="-110 -110 220 220" fill="none" stroke="currentColor" stroke-width="1.1"';
+  return `<svg class="m1" ${s}>${a}<circle r="104" stroke-dasharray="2 4"/></svg><svg class="m2" ${s}>${b}<circle r="50"/><circle r="12" fill="currentColor"/></svg>`;
+}
+document.querySelectorAll('[data-m]').forEach(e => e.innerHTML = mandala());
+function bloom(){ return '<img src="magnolia.webp" alt="">'; }
+document.querySelectorAll('[data-f]').forEach(e => e.innerHTML = bloom());
+
+// pita berjalan
+$('mq').textContent = ' Walimatul Khitan ✦ ' + CONFIG.namaLengkap + ' ✦ ' + CONFIG.tanggalPendek + ' ✦ '.repeat(1);
+$('mq').textContent = $('mq').textContent.repeat(12);
+
+// (bar progres dan paralaks digabung di bawah memakai requestAnimationFrame)
+
+// percikan bintang saat disentuh
+document.addEventListener('click', e => {
+  for (let i = 0; i < 8; i++) {
+    const s = document.createElement('i'), a = Math.PI * 2 * i / 8, r = 28 + Math.random() * 26;
+    s.className = 'spark';
+    s.style.cssText = `left:${e.clientX - 6}px;top:${e.clientY - 6}px;--dx:${Math.cos(a) * r}px;--dy:${Math.sin(a) * r}px`;
+    document.body.appendChild(s); setTimeout(() => s.remove(), 900);
+  }
+});
+
+// angka menghitung naik
+const cio = new IntersectionObserver(es => es.forEach(x => {
+  if (!x.isIntersecting) return; cio.unobserve(x.target);
+  const to = +x.target.dataset.to, t0 = performance.now();
+  (function step(t){ const p = Math.min(1, (t - t0) / 1600); x.target.textContent = Math.round(to * (1 - Math.pow(1 - p, 3))); if (p < 1) requestAnimationFrame(step); })(t0);
+}), {threshold:.6});
+document.querySelectorAll('.count').forEach(el => cio.observe(el));
+
+// partikel belah ketupat jatuh
+const fx = $('fx'), cols = ['#b8913f','#e6c97a','#b5525f','#e2c9b0'];
+for (let i=0;i<16;i++){
+  const p = document.createElement('i');
+  p.style.cssText = `left:${Math.random()*100}%;--s:${6+Math.random()*9}px;--c:${cols[i%4]};--t:${9+Math.random()*9}s;--d:-${Math.random()*14}s;--x:${(Math.random()-.5)*120}px`;
+  fx.appendChild(p);
+}
+
+// kelopak bunga berguguran + bintang emas
+for (let i = 0; i < 14; i++) {
+  const p = document.createElement('i'); p.className = 'petal';
+  p.style.cssText = `left:${Math.random()*100}%;--s:${10+Math.random()*10}px;--t:${11+Math.random()*10}s;--d:-${Math.random()*16}s;--x:${(Math.random()-.5)*160}px;--c:${['#fff','#f0e2d0','#e2c9b0','#f1dc9b'][i%4]}`;
+  fx.appendChild(p);
+}
+for (let i = 0; i < 12; i++) {
+  const s = document.createElement('i'); s.className = 'star';
+  s.style.cssText = `top:${Math.random()*100}%;left:${Math.random()*100}%;animation-delay:${(Math.random()*2.4).toFixed(2)}s`;
+  fx.appendChild(s);
+}
+// rangkaian bunga menggantung di sudut tiap bagian
+document.querySelectorAll('section:not(#hero)').forEach(sec => ['l','r'].forEach(side => {
+  const b = document.createElement('div'); b.className = `bloom cb t ${side}`; b.innerHTML = bloom(); sec.appendChild(b);
+}));
+
+// hiasan gambar: ranting magnolia & paisley emas di bagian terang
+function deco(sec, cls, src){
+  if (!sec) return;
+  const im = document.createElement('img'); im.className = 'art ' + cls; im.src = src; im.alt = ''; im.loading = 'lazy';
+  if (cls.includes('ranting')) sec.style.paddingTop = '135px';
+  if (/ bl| br/.test(' ' + cls)) sec.style.paddingBottom = '185px';
+  if (cls.includes(' tl')) sec.style.paddingTop = '160px';
+  sec.appendChild(im);
+}
+const pembuka = document.querySelector('.marquee').nextElementSibling;
+deco(pembuka, 'ranting', 'ranting.webp');
+deco(pembuka, 'paisley bl', 'paisley.webp');
+deco($('perjalanan'), 'paisley tl', 'paisley.webp');
+const acara = $('mapBtn').closest('section');
+deco(acara, 'ranting dua', 'ranting.webp');
+deco(acara, 'paisley br', 'paisley.webp');
+deco(document.querySelector('.arch').closest('section'), 'lili ka', 'lili.webp');
+deco($('hadiah'), 'lili ki', 'lili.webp');
+
+// bintang berkedip di langit halaman utama
+for (let i = 0; i < 22; i++) {
+  const s = document.createElement('i'); s.className = 'star'; const z = 6 + Math.random() * 9;
+  s.style.cssText = `top:${3 + Math.random()*60}%;left:${Math.random()*100}%;width:${z}px;height:${z}px;animation-delay:${(Math.random()*2.4).toFixed(2)}s`;
+  $('hero').appendChild(s);
+}
+// awan dan kelopak di cover
+const cv = $('cover');
+[['top:14%',26,0],['top:42%',38,-12],['top:70%',32,-20]].forEach(([top,dur,del]) => {
+  const c = document.createElement('i'); c.className = 'cloud';
+  c.style.cssText = `${top};left:-200px;animation-duration:${dur}s;animation-delay:${del}s`; cv.appendChild(c);
+});
+const cfx = document.createElement('div'); cfx.id = 'cfx'; cv.appendChild(cfx);
+for (let i = 0; i < 16; i++) {
+  const p = document.createElement('i');
+  p.style.cssText = `left:${Math.random()*100}%;--s:${9+Math.random()*10}px;--t:${9+Math.random()*8}s;--d:-${Math.random()*14}s;--x:${(Math.random()-.5)*140}px;--c:${['#fff','#fff4cf','#f1dc9b','#fde7d3'][i%4]}`;
+  cfx.appendChild(p);
+}
+// burung terbang, daun gugur, awan batik melayang
+function sprite(src, cls, host, css){ const im = document.createElement('img'); im.src = src; im.alt = ''; im.className = cls; im.style.cssText = css; host.appendChild(im); return im; }
+sprite('burung.webp', 'burung', $('hero'), 'top:8%;width:76px;animation-delay:-4s,0s');
+sprite('burung.webp', 'burung kecil', $('hero'), 'top:17%;width:48px;animation-duration:36s,1.1s;animation-delay:-18s,-.4s');
+sprite('burung.webp', 'burung', cv, 'top:11%;width:62px;animation-delay:-9s,0s');
+sprite('awan-batik.webp', 'awan-batik', $('hero'), 'top:30%;width:118px;animation-delay:-22s');
+sprite('awan-batik.webp', 'awan-batik', $('hero'), 'top:52%;width:84px;animation-delay:-52s;animation-duration:95s;opacity:.38');
+const leafCss = () => `left:${Math.random()*100}%;--s:${22+Math.random()*16}px;--t:${12+Math.random()*10}s;--d:-${Math.random()*20}s;--x:${(Math.random()-.5)*180}px`;
+for (let i = 0; i < 5; i++) sprite('daun.webp', 'daun', fx, leafCss());
+for (let i = 0; i < 4; i++) sprite('daun.webp', 'daun', cfx, leafCss());
+
+// bunga mekar & ranting masuk saat terlihat
+const gio = new IntersectionObserver(es => es.forEach(x => { if (x.isIntersecting) { x.target.classList.add('go'); gio.unobserve(x.target); } }), {threshold:.1});
+document.querySelectorAll('.bloom,.art').forEach(el => gio.observe(el));
+setTimeout(() => document.querySelectorAll('.bloom,.art').forEach(el => el.classList.add('go')), 8000);
+// langit sebagai lapisan sendiri + paralaks halus (requestAnimationFrame)
+const mkSky = (host, pos) => { const s = document.createElement('div'); s.className = 'sky ' + pos; host.insertBefore(s, host.firstChild); return s; };
+const heroSky = mkSky($('hero'), 'top'), footEl = document.querySelector('footer'), footSky = mkSky(footEl, 'bottom');
+const clamp = (v, a, b) => Math.max(a, Math.min(b, v));
+let tick2 = false;
+function onScroll(){
+  if (tick2) return; tick2 = true;
+  requestAnimationFrame(() => {
+    const y = scrollY, max = document.documentElement.scrollHeight - innerHeight;
+    $('prog').style.width = (max > 0 ? y / max * 100 : 0) + '%';
+    heroSky.style.translate = '0 ' + clamp(y * 0.12, 0, 70) + 'px';
+    footSky.style.translate = '0 ' + clamp(-(max - y) * 0.06, -70, 0) + 'px';
+    tick2 = false;
+  });
+}
+addEventListener('scroll', onScroll, {passive:true});
+onScroll();
+
+// animasi hanya berjalan untuk bagian yang terlihat (lebih ringan, lebih mulus)
+const pio = new IntersectionObserver(es => es.forEach(x => x.target.classList.toggle('paused', !x.isIntersecting)), {rootMargin:'160px 0px'});
+document.querySelectorAll('#hero, section, footer, .marquee').forEach(el => pio.observe(el));
+
+// isi halaman utama muncul berurutan setelah gerbang terbuka
+document.body.classList.add('pre');
+[...$('hero').children].filter(e => e.matches('.bismillah,.eyebrow,.photo-wrap,h1,p,.cd,.scroll')).forEach((e, i) => { e.classList.add('hc'); e.style.setProperty('--i', i); });
+
+// doa dan ayat muncul kata demi kata
+document.querySelectorAll('.ayat, .doa p').forEach(el => {
+  el.innerHTML = el.textContent.trim().split(/\s+/).map((w, i) => `<span class="w" style="--i:${i}">${w}</span>`).join(' ');
+});
+
+// musik latar (file musik.mp3 diletakkan di samping undangan; tombol tersembunyi bila file tidak ada)
+const bgm = $('bgm'), mb = $('music');
+bgm.addEventListener('error', () => { mb.hidden = true; });
+bgm.addEventListener('play', () => mb.classList.add('playing'));
+bgm.addEventListener('pause', () => mb.classList.remove('playing'));
+mb.onclick = () => bgm.paused ? bgm.play().catch(()=>{}) : bgm.pause();
+
+$('openBtn').onclick = () => {
+  $('cover').classList.add('open');
+  document.body.classList.remove('locked'); scrollTo(0,0);
+  mb.hidden = false;
+  bgm.play().catch(()=>{});
+  for (let i = 0; i < 46; i++) {
+    const s = document.createElement('i'), a = Math.random() * 6.283, r = 80 + Math.random() * 320;
+    s.className = 'spark';
+    s.style.cssText = `left:${innerWidth/2 - 6}px;top:${innerHeight*0.45}px;--dx:${Math.cos(a)*r}px;--dy:${Math.sin(a)*r}px;animation-duration:${(0.9 + Math.random()*0.9).toFixed(2)}s`;
+    document.body.appendChild(s); setTimeout(() => s.remove(), 1900);
+  }
+  const g = $('gate');
+  g.classList.add('show');
+  setTimeout(() => g.classList.add('go'), 1500);
+  setTimeout(() => g.classList.add('fade'), 3700);
+  setTimeout(() => { document.body.classList.remove('pre'); document.body.classList.add('entered'); }, 3500);
+  setTimeout(() => { g.classList.remove('show', 'go', 'fade'); $('cover').classList.add('paused'); }, 5100);
+};
+
+// galeri: perbesar foto
+const lb = $('lb');
+document.querySelectorAll('.gal img').forEach(im => im.onclick = () => { lb.querySelector('img').src = im.src; lb.classList.add('show'); });
+lb.onclick = () => lb.classList.remove('show');
+
+// hitung mundur
+const target = new Date(CONFIG.mulai).getTime(), last = {};
+function setNum(id, v){ const el=$(id); if(last[id]!==v){ el.textContent=v; el.classList.remove('bump'); void el.offsetWidth; el.classList.add('bump'); last[id]=v; } }
+(function tick(){
+  const t = Math.max(0, target - Date.now());
+  setNum('d', Math.floor(t/864e5)); setNum('h', Math.floor(t/36e5)%24);
+  setNum('m', Math.floor(t/6e4)%60); setNum('s', Math.floor(t/1e3)%60);
+  setTimeout(tick,1000);
+})();
+
+$('mapBtn').href = CONFIG.petaUrl;
+const iso = s => new Date(s).toISOString().replace(/[-:]|\.\d{3}/g,'');
+$('calBtn').href = 'https://calendar.google.com/calendar/render?action=TEMPLATE'
+  + '&text=' + encodeURIComponent('Khitanan ' + CONFIG.namaLengkap)
+  + '&dates=' + iso(CONFIG.mulai) + '/' + iso(CONFIG.selesai)
+  + '&location=' + encodeURIComponent(CONFIG.lokasiNama + ', ' + CONFIG.lokasiAlamat);
+
+function toast(m){ const t=$('toast'); t.textContent=m; t.classList.add('show'); setTimeout(()=>t.classList.remove('show'),2200); }
+
+if ($('rsvpForm')) $('rsvpForm').onsubmit = e => {
+  e.preventDefault();
+  const msg = `Assalamu'alaikum, saya ${$('rNama').value}.\nKonfirmasi kehadiran di khitanan ${CONFIG.namaLengkap}: ${$('rHadir').value}.\nJumlah tamu: ${$('rJumlah').value} orang.`;
+  window.open(`https://wa.me/${CONFIG.whatsapp}?text=${encodeURIComponent(msg)}`, '_blank');
+};
+
+// ucapan (tersimpan di browser ini saja)
+const KEY = 'ucapan-' + CONFIG.nama;
+const seed = [{n:'Keluarga Besar',p:'Barakallah, semoga Najmi tumbuh menjadi anak yang saleh dan membanggakan orang tua. Aamiin.',t:Date.now()-864e5}];
+const esc = s => s.replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+function load(){ try{ return JSON.parse(localStorage.getItem(KEY)||'null') || seed; }catch(e){ return seed; } }
+function render(){
+  $('wishes').innerHTML = load().map(w =>
+    `<div class="wish"><b>${esc(w.n)}</b><small>${new Date(w.t).toLocaleDateString('id-ID')}</small>${w.h === undefined ? '' : `<span class="chip ${w.h ? 'ok' : 'no'}">${w.h ? 'Hadir · ' + w.j + ' orang' : 'Tidak hadir'}</span>`}<p>${esc(w.p)}</p></div>`).join('');
+}
+$('wishForm').onsubmit = e => {
+  e.preventDefault();
+  const nama = $('wNama').value.trim(), hadirTxt = $('wHadir').value, jml = $('wJumlah').value, doa = $('wPesan').value.trim();
+  const hadir = hadirTxt.startsWith('Insya');
+  const list = load(); list.unshift({n:nama, p:doa, t:Date.now(), h:hadir, j:hadir ? jml : 0});
+  try{ localStorage.setItem(KEY, JSON.stringify(list)); }catch(e){}
+  if (CONFIG.whatsapp) {
+    const msg = `Assalamu'alaikum, saya ${nama}.\nKonfirmasi kehadiran di khitanan ${CONFIG.namaLengkap}: ${hadirTxt}.` + (hadir ? `\nJumlah yang hadir: ${jml} orang.` : '') + `\n\nUcapan & doa:\n${doa}`;
+    window.open(`https://wa.me/${CONFIG.whatsapp}?text=${encodeURIComponent(msg)}`, '_blank');
+  }
+  $('wPesan').value=''; render(); toast('Terima kasih atas konfirmasi dan doanya 🤍');
+};
+render();
+
+if ($('banks')) {
+  $('banks').innerHTML = CONFIG.rekening.map((r,i) => `
+    <div class="card bank reveal zoomin">
+      <div class="bank-name">${esc(r.bank)}</div>
+      <div class="rek">${esc(r.norek)}</div>
+      ${r.atasNama ? `<p>a.n. ${esc(r.atasNama)}</p>` : ''}
+      <button class="btn ghost" data-i="${i}">Salin Nomor</button>
+    </div>`).join('');
+  $('banks').onclick = e => {
+    const b = e.target.closest('button[data-i]'); if(!b) return;
+    const num = CONFIG.rekening[b.dataset.i].norek.replace(/\s/g,'');
+    (navigator.clipboard ? navigator.clipboard.writeText(num) : Promise.reject()).then(()=>toast('Nomor disalin'), ()=>toast(num));
+  };
+}
+
+// animasi muncul saat digulir
+const io = new IntersectionObserver(es => es.forEach(x => { if (x.isIntersecting){ x.target.classList.add('in'); io.unobserve(x.target); } }), {threshold:.12, rootMargin:'0px 0px -6% 0px'});
+document.querySelectorAll('.reveal').forEach(el => io.observe(el));
+</script>
+
+</body></html>
